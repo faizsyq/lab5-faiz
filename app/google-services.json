@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "127481782660",
+    "project_id": "lab5-faiz-72e68",
+    "storage_bucket": "lab5-faiz-72e68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127481782660:android:536ba9ec81dd0f9e9c7dd1",
+        "android_client_info": {
+          "package_name": "com.example.lab5_faiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpvuLaDP3YNRAFcdhLP0lNGTg0-2kkP7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
